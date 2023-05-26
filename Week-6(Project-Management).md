@@ -4,7 +4,8 @@
 # **Estimated Hour:**
  40 minutes
 
-# **Content Insights:** Trello is a greate tool for a group project management and keeping up to date with all the tass needed to be done. We are going to use trello for dividing up the parts needed to be done for the project and put out name on the card who is doing to do the task.
+# **Content Insights:** 
+Trello is a greate tool for a group project management and keeping up to date with all the tass needed to be done. We are going to use trello for dividing up the parts needed to be done for the project and put out name on the card who is doing to do the task.
 We are use going to use github for our theme and discord for communication.
 
 # **Career Employability:**
